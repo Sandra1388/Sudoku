@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sudoku Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="app-container">
+    <h1>Sudoku Game</h1>
+    <p>Time: <span id="timer">0</span> seconds</p>
+
+    <div id="sudoku-grid"></div>
+
+    <div class="buttons">
+        <button onclick="checkSolution()">Check Solution</button>
+        <button onclick="resetGame()">New Game</button>
+    </div>
+</div>
+
+<!-- Popup -->
+<div class="popup-overlay" id="popup">
+    <div class="popup">
+        <h2 id="popup-title"></h2>
+        <p id="popup-message"></p>
+        <button onclick="closePopup()">OK</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
